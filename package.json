@@ -1,0 +1,36 @@
+{
+  "name": "agent-chat-search",
+  "version": "0.1.0",
+  "description": "Cross-agent local chat full-text search plugin & MCP App for Antigravity and MCP clients.",
+  "main": "src/server.mjs",
+  "scripts": {
+    "build": "node ui/build.mjs",
+    "start": "node --no-warnings src/server.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "mcp-app",
+    "ai-agent",
+    "chat-search",
+    "sqlite",
+    "fts5"
+  ],
+  "author": "bakciam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bakciam/agent-chat-search.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "agent-chat-search",
+  "displayName": "全 Agent 对话搜索",
+  "version": "0.1.0",
+  "description": "跨本机 9 大 AI Agent（Antigravity、Codex、WorkBuddy、DeepSeek Harness、Cline、Claude Code、Grok CLI、Cursor、Gemini CLI）的增量全文对话搜索与可视化侧边栏面板。",
+  "author": {
+    "name": "bakciam",
+    "url": "https://github.com/bakciam"
+  },
+  "repository": "https://github.com/bakciam/agent-chat-search",
+  "homepage": "https://github.com/bakciam/agent-chat-search",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开全 Agent 对话搜索面板",
+    "在所有历史 AI 对话里搜一下「WebSocket 重连」相关的讨论",
+    "同步全平台对话索引并查看各 Agent 的会话统计"
+  ]
+}
